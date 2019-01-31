@@ -4,7 +4,7 @@ Welcome to the React Spanish Language Translation Project!
 
 You can check the following spreadsheet for pages that need to be translated:
 
-https://docs.google.com/spreadsheets/d/1DJweb5z-ICDCfmGQbrZvB18Pbo83w606ACfKEcaxpx4/edit?usp=sharing
+https://drive.google.com/open?id=1T4D79DHrhMI8j-6NUAvV1V7olY67ISnpYgrT-u2V1ZU
 
 Please ask @tesseralis for permission to contribute.
 
