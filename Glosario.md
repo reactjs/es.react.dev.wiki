@@ -82,3 +82,7 @@ O también:
 ### Library
 
 El término más adecuado que refleja la analogía original es "biblioteca". Evita por tanto usar el calco semántico "librería".
+
+### Major, minor, patch version
+
+Para que los términos resulten los más familiares posible utilizamos la misma nomenclatura de la traducción de [Semver](https://semver.org/lang/es/): versión mayor, versión menor, versión parche.
