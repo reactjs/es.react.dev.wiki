@@ -145,3 +145,7 @@ Ejemplos:
 ## Voz pasiva
 
 En la documentación original en inglés se recurre frecuentemente a la voz pasiva. En la traducción también puede usarse una construcción pasiva o la voz activa. La elección dependerá el contexto y la naturalidad de la traducción final. Es por ello que debe evitarse solo utilizar la pasiva analítica producto del calco al original. Por ejemplo: "The file was generated" podría traducirse como "el archivo fue generado" (pasiva analítica), pero también "se generó el archivo" (pasiva refleja).
+
+## Tono
+
+El estilo entre las páginas de la documentación [puede variar](https://github.com/reactjs/react.dev/blob/main/CONTRIBUTING.md#guidelines-for-text) y la traducción debe respetar el tono original.
