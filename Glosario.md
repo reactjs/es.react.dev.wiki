@@ -39,6 +39,7 @@
 | state | estado |
 | string | *string* |
 | Suspense boundary | barrera de Suspense |
+| spread syntax | sintaxis de propagación |
 | template literals | *template literals* |
 | typechecking | comprobación de tipos|
 | UI | Interfaz de usuario / UI |
