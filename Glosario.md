@@ -12,6 +12,7 @@
 | callback | *callback* |
 | camelCase | *camelCase* |
 | caveats | limitaciones|
+| click me | Haz clic aquí (en este tipo de documentación en español no es común que un elemento de UI se exprese como un sujeto animado) |
 | codebase | base de código |
 | controlled component | componente controlado |
 | debugging | depuración |
@@ -49,6 +50,7 @@
 | string | *string* |
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
+| tag | etiqueta |
 | template literals | *template literals* |
 | throw (an error / an exception) | lanzar (un error / una excepción) |
 | tutorial | tutorial |
