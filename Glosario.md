@@ -16,6 +16,7 @@
 | controlled component | componente controlado |
 | debugging | depuración |
 | demo | demo (f) |
+| Effect | Efecto (en terminología de React, respetar el uso de mayúsculas) |
 | event handler | manejador de eventos |
 | event handler function | función manejadora de eventos |
 | error boundary | barrera de error |
@@ -27,21 +28,30 @@
 | indentation | sangrado / tabulación |
 | lazy initialization | inicialización diferida |
 | library | biblioteca |
+| lifecycle | ciclo de vida |
 | lift(ing) the state up | levantar el estado |
+| linter | *linter* |
 | lowercase | minúscula(s) |
+| markup (language) | (lenguage de) marcado |
 | mutable, mutation, immutability, immutable | mutable, mutación, inmutabilidad, inmutable|
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
+| prop drilling | perforación de props |
 | React element | Elemento de React |
-| render | renderizar (verb), renderizado (noun)
+| render | renderizar (verb), renderizado (noun) |
+| render props | props de renderizado |
+| repository | repositorio (en el contexto de control de versiones) |
 | ref / refs | ref / refs (f) |
 | shallow rendering | renderizado superficial |
 | set the state | asignar el estado |
+| side effects | efectos secundarios |
 | state | estado |
 | string | *string* |
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
 | template literals | *template literals* |
+| throw (an error / an exception) | lanzar (un error / una excepción) |
+| tutorial | tutorial |
 | typechecking | comprobación de tipos|
 | UI | Interfaz de usuario / UI |
 | uncontrolled component | componente no controlado |
