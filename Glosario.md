@@ -15,6 +15,7 @@
 | debugging | depuración |
 | event handler | manejador de eventos |
 | event handler function | función manejadora de eventos |
+| error boundary | barrera de error |
 | DOM | DOM |
 | framework | *framework* |
 | function component | componente de función |
@@ -32,7 +33,7 @@
 | set the state | asignar el estado |
 | state | estado |
 | string | *string* |
-| Suspense barrier | barrera de Suspense |
+| Suspense boundary | barrera de Suspense |
 | template literals | *template literals* |
 | uncontrolled component | componente no controlado |
 | update the state | actualizar el estado
