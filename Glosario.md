@@ -59,4 +59,4 @@
 
 ### Support
 
-La palabra inglesa *support* puede ser un falso amigo cuando se utiliza en el sentido de «admitir», «ser compatible» u «operar con» mientras en español solo se suelen aceptar las acepciones de sostener y tolerar. La elección dependerá del contexto. Por ejemplo: *"React supports all of the built-in HTML and SVG components."* puede traducirse «React admite todos los componentes nativos de HTML y SVG» en lugar de «React soporta todos los componentes nativos de HTML y SVG».
+La palabra inglesa *support* puede ser un falso amigo cuando se utiliza en el sentido de «admitir», «ser compatible» u «operar con» mientras en español solo se suelen aceptar las acepciones de «sostener» y «tolerar». La elección dependerá del contexto. Por ejemplo: *"React supports all of the built-in HTML and SVG components."* puede traducirse como «React admite todos los componentes nativos de HTML y SVG» en lugar de «React soporta todos los componentes nativos de HTML y SVG».
