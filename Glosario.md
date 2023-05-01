@@ -27,6 +27,7 @@
 | indentation | sangrado / tabulación |
 | lazy initialization | inicialización diferida |
 | library | biblioteca |
+| lift(ing) the state up | levantar el estado |
 | lowercase | minúscula(s) |
 | mutable, mutation, immutability, immutable | mutable, mutación, inmutabilidad, inmutable|
 | portal(s) | portal(es) |
