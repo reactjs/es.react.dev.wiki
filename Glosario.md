@@ -32,7 +32,7 @@
 | lift(ing) the state up | levantar el estado |
 | linter | *linter* |
 | lowercase | minúscula(s) |
-| markup (language) | (lenguage de) marcado |
+| markup (language) | (lenguaje de) marcado |
 | mutable, mutation, immutability, immutable | mutable, mutación, inmutabilidad, inmutable|
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
