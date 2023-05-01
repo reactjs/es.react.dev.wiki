@@ -149,3 +149,7 @@ En la documentación original en inglés se recurre frecuentemente a la voz pasi
 ## Tono
 
 El estilo entre las páginas de la documentación [puede variar](https://github.com/reactjs/react.dev/blob/main/CONTRIBUTING.md#guidelines-for-text) y la traducción debe respetar el tono original.
+
+## Frases idiomáticas
+
+En el original pueden aparecer el uso de expresiones idiomáticas de difícil traducción. Como primer paso dirígete al [glosario](https://github.com/reactjs/es.react.dev/wiki/Glosario) para ver si ya hay alguna traducción de referencia. Si no es el caso es necesario ver el tono y la intención de la frase en el contexto original para poder realizar una reescritura con frases idiomáticas o no que resulten naturales en español.
