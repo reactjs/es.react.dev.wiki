@@ -60,3 +60,21 @@
 ### Support
 
 La palabra inglesa *support* puede ser un falso amigo cuando se utiliza en el sentido de «admitir», «ser compatible» u «operar con» mientras en español solo se suelen aceptar las acepciones de «sostener» y «tolerar». La elección dependerá del contexto. Por ejemplo: *"React supports all of the built-in HTML and SVG components."* puede traducirse como «React admite todos los componentes nativos de HTML y SVG» en lugar de «React soporta todos los componentes nativos de HTML y SVG».
+
+### Instead
+
+En la documentación a menudo se encuentran frases que indican un enfoque alternativo de la forma "do this and that *instead*". La traducción a menudo puede utilizar frases como «en cambio» o «en su lugar», pero no necesariamente debe estar limitada a estas. Tampoco es necesario mantener el orden que tiene en la oración. Lo más importante es mantener la intención y que el resultado resulte natural en español. Por ejemplo:
+
+> perform your work in componentDidMount() or the other lifecycle methods instead
+
+⬇️
+
+> opta por hacer el trabajo en componentDidMount() y otros métodos de ciclo de vida 
+
+O también:
+
+> consider using the prop directly instead
+
+⬇️
+
+> mira si en cambio puedes usar la prop directamente
