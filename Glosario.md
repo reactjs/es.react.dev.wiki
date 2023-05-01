@@ -27,7 +27,7 @@
 | key | *key* (f) |
 | indentation | sangrado / tabulación |
 | lazy initialization | inicialización diferida |
-| library | biblioteca |
+| library | biblioteca ([ver más](#library)) |
 | lifecycle | ciclo de vida |
 | lift(ing) the state up | levantar el estado |
 | linter | *linter* |
@@ -78,3 +78,7 @@ O también:
 ⬇️
 
 > mira si en cambio puedes usar la prop directamente
+
+### Library
+
+El término más adecuado que refleja la analogía original es "biblioteca". Evita por tanto usar el calco semántico "librería".
