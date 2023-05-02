@@ -14,6 +14,7 @@
 | click me | Haz clic aquí (en este tipo de documentación en español no es común que un elemento de UI se exprese como un sujeto animado) |
 | codebase | base de código |
 | controlled component | componente controlado |
+| data | datos |
 | debugging | depuración |
 | demo | demo (f) |
 | Effect | Efecto (en terminología de React, respetar el uso de mayúsculas) |
