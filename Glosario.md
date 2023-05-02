@@ -42,7 +42,7 @@
 | React element | Elemento de React |
 | ref / refs | ref / refs (f) |
 | return, return value | devolver, valor de devolución |
-| render | renderizar (verb), renderizado (noun) |
+| render | renderizar (verbo), renderizado (nombre) |
 | render props | props de renderizado |
 | repository | repositorio (en el contexto de control de versiones) |
 | shallow rendering | renderizado superficial |
