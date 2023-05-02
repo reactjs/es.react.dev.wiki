@@ -11,6 +11,7 @@
 | (event) bubbling | propagación (de eventos) | 
 | callback | *callback* |
 | camelCase | *camelCase* |
+| click | clic (nombre) / hacer clic (verbo) |
 | click me | Haz clic aquí (en este tipo de documentación en español no es común que un elemento de UI se exprese como un sujeto animado) |
 | codebase | base de código |
 | controlled component | componente controlado |
