@@ -66,6 +66,8 @@
 
 Hay algunas secciones compartidas por todas las páginas de referencia y por tanto deberían mantener una consistencia:
 
+|inglés|español|
+|-|-|
 | Caveats | Advertencias |
 | Usage | Uso |
 
