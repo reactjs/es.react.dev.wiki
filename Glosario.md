@@ -47,6 +47,7 @@
 | set the state | asignar el estado |
 | side effects | efectos secundarios |
 | state | estado |
+| `StrictMode`, Strict Mode | Al referirse al componente `StrictMode` nunca traducir, en otro caso «Modo Estricto» |
 | string | *string* |
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
