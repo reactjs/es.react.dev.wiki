@@ -51,7 +51,7 @@
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
 | tag | etiqueta |
-| template literals | *template literals* |
+| template literals | literales de plantilla |
 | throw (an error / an exception) | lanzar (un error / una excepción) |
 | tutorial | tutorial |
 | typechecking | comprobación de tipos|
