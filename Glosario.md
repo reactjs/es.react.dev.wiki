@@ -11,7 +11,6 @@
 | (event) bubbling | propagación (de eventos) | 
 | callback | *callback* |
 | camelCase | *camelCase* |
-| caveats | limitaciones|
 | click me | Haz clic aquí (en este tipo de documentación en español no es común que un elemento de UI se exprese como un sujeto animado) |
 | codebase | base de código |
 | controlled component | componente controlado |
@@ -59,6 +58,13 @@
 | UI | Interfaz de usuario / UI |
 | uncontrolled component | componente no controlado |
 | update the state | actualizar el estado |
+
+### Secciones de las páginas de referencia
+
+Hay algunas secciones compartidas por todas las páginas de referencia y por tanto deberían mantener una consistencia:
+
+| Caveats | Advertencias |
+| Usage | Uso |
 
 ### Support
 
