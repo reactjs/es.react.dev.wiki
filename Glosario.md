@@ -2,12 +2,13 @@
 
 |inglés|español|
 |-|-|
+| API | API (f) |
 | app | aplicación |
-| array | *array* |
+| array | *array* (m) |
 | arrow function | función flecha |
 | assert | comprobar |
 | bug | error |
-| bundler | *bundler* |
+| bundler | *bundler* (n) |
 | (event) bubbling | propagación (de eventos) | 
 | callback | *callback* |
 | camelCase | *camelCase* |
@@ -17,28 +18,32 @@
 | controlled component | componente controlado |
 | data | datos |
 | debugging | depuración |
+| deprecated | obsoleto |
 | demo | demo (f) |
 | Effect | Efecto (en terminología de React, respetar el uso de mayúsculas) |
 | event handler | manejador de eventos |
 | event handler function | función manejadora de eventos |
 | error boundary | barrera de error |
 | DOM | DOM |
-| framework | *framework* |
+| framework | *framework* (m) |
 | function component | componente de función |
 | (React) Hook | Hook de React (respetar el uso de mayúsculas) |
 | key | *key* (f) |
 | indentation | sangrado / tabulación |
 | lazy initialization | inicialización diferida |
+| legacy (as in legacy code / API) | heredado (código heredado, API heredada) |
 | library | biblioteca ([ver más](#library)) |
 | lifecycle | ciclo de vida |
 | lift(ing) the state up | levantar el estado |
-| linter | *linter* |
+| linter | *linter* (m) |
 | lowercase | minúscula(s) |
 | markup (language) | (lenguaje de) marcado |
 | mutable, mutation, immutability, immutable | mutable, mutación, inmutabilidad, inmutable|
+| polyfill | *polyfill* (m) |
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
 | prop drilling | perforación de props |
+| React built-in component | componente integrado de React |
 | React element | Elemento de React |
 | ref / refs | ref / refs (f) |
 | return, return value | devolver, valor de devolución |
@@ -50,7 +55,7 @@
 | side effects | efectos secundarios |
 | state | estado |
 | `StrictMode`, Strict Mode | Al referirse al componente `StrictMode` nunca traducir, en otro caso «Modo Estricto» |
-| string | *string* |
+| string | *string* (m) |
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
 | tag | etiqueta |
