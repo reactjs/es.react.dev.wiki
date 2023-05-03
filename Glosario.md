@@ -7,6 +7,7 @@
 | array | *array* (m) |
 | arrow function | función flecha |
 | assert | comprobar |
+| built-in (components, Hooks) | (componentes, Hooks) integrados |
 | bug | error |
 | bundler | *bundler* (n) |
 | (event) bubbling | propagación (de eventos) | 
@@ -44,7 +45,6 @@
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
 | prop drilling | perforación de props |
-| React built-in component | componente integrado de React |
 | React element | Elemento de React |
 | ref / refs | ref / refs (f) |
 | return, return value | devolver, valor de devolución |
