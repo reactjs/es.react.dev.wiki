@@ -21,6 +21,7 @@
 | deprecated | obsoleto |
 | demo | demo (f) |
 | Effect | Efecto (en terminología de React, respetar el uso de mayúsculas) |
+| escape hatch | puerta de escape (preferiblemente al referirse a APIs de React, en otros contextos puede variar) |
 | event handler | manejador de eventos |
 | event handler function | función manejadora de eventos |
 | error boundary | barrera de error |
@@ -50,8 +51,8 @@
 | render | renderizar (verbo), renderizado (nombre) |
 | render props | props de renderizado |
 | repository | repositorio (en el contexto de control de versiones) |
-| shallow rendering | renderizado superficial |
 | set the state | asignar el estado |
+| shallow rendering | renderizado superficial |
 | side effects | efectos secundarios |
 | state | estado |
 | `StrictMode`, Strict Mode | Al referirse al componente `StrictMode` nunca traducir, en otro caso «Modo Estricto» |
