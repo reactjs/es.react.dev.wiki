@@ -156,3 +156,7 @@ El estilo entre las páginas de la documentación [puede variar](https://github.
 ## Frases idiomáticas
 
 En el original pueden aparecer el uso de expresiones idiomáticas de difícil traducción. Como primer paso dirígete al [glosario](https://github.com/reactjs/es.react.dev/wiki/Glosario) para ver si ya hay alguna traducción de referencia. Si no es el caso es necesario ver el tono y la intención de la frase en el contexto original para poder realizar una reescritura con frases que resulten naturales en español. Se debe tener en cuenta que si se opta por un modismo en español debe estar los suficientemente extendido para que sea entendible sin importar la variante dialectal.
+
+## Mayúsculas en terminología de React
+
+En algunos casos el equipo de React ha elegido diferenciar conceptos específicos de React del significado usual de la palabra mediante el uso de mayúscula: “*Hook*”, “*Effect*”, etc. En las traducciones se respetará este uso de las mayúsculas: «Hook», «Efecto», etc.
