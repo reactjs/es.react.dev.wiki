@@ -25,7 +25,7 @@
 | event handler | manejador de eventos |
 | event handler function | función manejadora de eventos |
 | error boundary | barrera de error |
-| DOM | DOM |
+| DOM | DOM (m) |
 | framework | *framework* (m) |
 | function component | componente de función |
 | (React) Hook | Hook de React (respetar el uso de mayúsculas) |
