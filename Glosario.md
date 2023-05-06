@@ -4,14 +4,14 @@
 |-|-|
 | API | API (f) |
 | app | aplicación |
-| array | *array* (m) |
+| array | array (m) |
 | arrow function | función flecha |
 | assert | comprobar |
 | built-in (components, Hooks) | (componentes, Hooks) integrados |
 | bug | error |
-| bundler | *bundler* (n) |
+| bundler | bundler (n) |
 | (event) bubbling | propagación (de eventos) | 
-| callback | *callback* |
+| callback | callback |
 | camelCase | *camelCase* |
 | click | clic (nombre) / hacer clic (verbo) |
 | click me | Haz clic aquí (en este tipo de documentación en español no es común que un elemento de UI se exprese como un sujeto animado) |
@@ -27,7 +27,7 @@
 | event handler function | función manejadora de eventos |
 | error boundary | barrera de error |
 | DOM | DOM (m) |
-| framework | *framework* (m) |
+| framework | framework (m) |
 | function component | componente de función |
 | (React) Hook | Hook de React (respetar el uso de mayúsculas) |
 | key | *key* (f) |
@@ -37,11 +37,11 @@
 | library | biblioteca ([ver más](#library)) |
 | lifecycle | ciclo de vida |
 | lift(ing) the state up | levantar el estado |
-| linter | *linter* (m) |
+| linter | linter (m) |
 | lowercase | minúscula(s) |
 | markup (language) | (lenguaje de) marcado |
 | mutable, mutation, immutability, immutable | mutable, mutación, inmutabilidad, inmutable|
-| polyfill | *polyfill* (m) |
+| polyfill | polyfill (m) |
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
 | prop drilling | perforación de props |
@@ -57,7 +57,7 @@
 | side effects | efectos secundarios |
 | state | estado |
 | `StrictMode`, Strict Mode | Al referirse al componente `StrictMode` nunca traducir, en otro caso «Modo Estricto» |
-| string | *string* (m) |
+| string | string (m) |
 | Suspense boundary | barrera de Suspense |
 | spread syntax | sintaxis de propagación |
 | tag | etiqueta |
