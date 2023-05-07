@@ -76,6 +76,7 @@ Hay algunas secciones compartidas por varias y que por tanto deberían mantener 
 |inglés|español|
 |-|-|
 | Caveats | Advertencias |
+| Troubleshooting | Solución de problemas |
 | Usage | Uso |
 | What's next? | ¿Qué sigue? |
 
