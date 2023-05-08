@@ -51,7 +51,6 @@
 | render | renderizar (verbo), renderizado (nombre) |
 | render props | props de renderizado |
 | repository | repositorio (en el contexto de control de versiones) |
-| See more examples below (link) | Ver más ejemplos debajo |
 | set the state | asignar el estado |
 | shallow rendering | renderizado superficial |
 | side effects | efectos secundarios |
@@ -76,6 +75,7 @@ Hay algunas secciones compartidas por varias y que por tanto deberían mantener 
 |inglés|español|
 |-|-|
 | Caveats | Advertencias |
+| See more examples below (link) | Ver más ejemplos abajo |
 | Troubleshooting | Solución de problemas |
 | Usage | Uso |
 | What's next? | ¿Qué sigue? |
