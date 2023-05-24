@@ -108,4 +108,4 @@ El término más adecuado que refleja la analogía original es "biblioteca". Evi
 
 ### Major, minor, patch version
 
-Para que los términos resulten los más familiares posible utilizamos la misma nomenclatura de la traducción de [Semver](https://semver.org/lang/es/): versión mayor, versión menor, versión parche.
+Para que los términos resulten familiares utilizamos la misma nomenclatura de la traducción de [Semver](https://semver.org/lang/es/): versión mayor, versión menor, versión parche.
