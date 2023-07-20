@@ -76,6 +76,7 @@ Hay algunas secciones compartidas por varias y que por tanto deberían mantener 
 |-|-|
 | Caveats | Advertencias |
 | See more examples below (link) | Ver más ejemplos abajo |
+| Returns | Devuelve |
 | Troubleshooting | Solución de problemas |
 | Usage | Uso |
 | What's next? | ¿Qué sigue? |
