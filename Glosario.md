@@ -23,8 +23,8 @@
 | demo | demo (f) |
 | Effect | Efecto (en terminología de React, respetar el uso de mayúsculas) |
 | escape hatch | puerta de escape (preferiblemente al referirse a APIs de React, en otros contextos puede variar) |
-| event handler/s | controlador/es de eventos |
-| event handler function | función controladora de eventos |
+| event handler/s | controlador/es de evento (m) \| controladora/s de evento (f)|
+| event handler function/s | función/es controladora/s de evento |
 | error boundary | barrera de error |
 | DOM | DOM (m) |
 | framework | framework (m) |
