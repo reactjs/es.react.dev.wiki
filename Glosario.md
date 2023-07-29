@@ -44,7 +44,7 @@
 | polyfill | polyfill (m) |
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
-| prop drilling | perforación de props |
+| prop drilling | perforación de prop |
 | React element | Elemento de React |
 | ref / refs | ref / refs (f) |
 | return, return value | devolver, valor de devolución |
