@@ -45,7 +45,7 @@
 | portal(s) | portal(es) |
 | prop / props | prop / props (f) |
 | prop drilling | perforación de prop |
-| React element | Elemento de React |
+| React element | elemento de React |
 | ref / refs | ref / refs (f) |
 | return, return value | devolver, valor de devolución |
 | render | renderizar (verbo), renderizado (nombre) |
